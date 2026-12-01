@@ -6,9 +6,9 @@
 # greys, one accent (moonfly blue) that marks focus and selection, moonfly's
 # own colours for states.
 #
-# The author's copy also keeps its own neovim.lua, hyprland.lua and terminal
-# configs (which a theme installed from git can't ship); after editing a
-# colour there, run `python3 sync-overrides.py` in the theme folder.
+# The author's copy also keeps overrides a theme installed from git can't
+# ship; after editing a colour there, run `python3 sync-overrides.py` in the
+# theme folder.
 mode = "dark"
 
 accent = "#80A0FF"               # moonfly blue

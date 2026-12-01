@@ -27,25 +27,8 @@ Or open the Omarchy menu, go to Install > Style > Theme, and paste the URL.
 - `t3code.json`: colours for T3 Code.
 - `backgrounds/`: the wallpaper.
 - `unlock.png`: an unlock screen, under Style > Unlock.
-- `neovim.lua`: the moonfly colorscheme for Neovim (see below).
 
-### Neovim
-
-The theme comes with `neovim.lua`, which sets Neovim to the original moonfly
-colorscheme. Omarchy doesn't run Lua from a theme installed from git, so
-after `omarchy theme install` it skips that file and says so ("Ignored in
-...: neovim.lua"). Neovim then gets the moonfly palette through Omarchy's
-Aether colorscheme (the screenshot above).
-
-To use the real moonfly colorscheme, make the theme folder your own by
-removing its git folder (read `neovim.lua` first, it's a few lines). The
-theme then won't update with `omarchy theme update`; install it again to get
-a newer version.
-
-```sh
-rm -rf ~/.config/omarchy/themes/moonfly/.git
-omarchy theme set moonfly
-```
+### Icons
 
 The icons stay Omarchy's Yaru. The author uses WhiteSur-dark. To use it too,
 install `whitesur-icon-theme` from the AUR, then run:
